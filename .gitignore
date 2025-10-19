@@ -1,0 +1,54 @@
+# --- Dépendances
+node_modules/
+docs/node_modules/
+.pnp/
+.pnp.js
+package-lock.json.lck
+
+# --- Builds / artefacts
+dist/
+build/
+.next/
+out/
+coverage/
+storybook-static/
+.storybook-out/
+
+# --- Caches/outils front
+.vite/
+.cache/
+parcel-cache/
+.eslintcache
+.stylelintcache
+
+# --- Logs & dossiers temporaires
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+tmp/
+.temp/
+.tmp/
+
+# --- Environnements (garde uniquement un exemple)
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Uploads locaux (à externaliser idéalement)
+public/uploads/
+uploads/
+storage/
+
+# --- OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
